@@ -1,12 +1,12 @@
 <ul>
 <li>
-[Home](https://github.com/BIAPT/EEGapp/wiki/Home)
+<a href="https://github.com/BIAPT/EEGapp/wiki/Home">Home</a>
 </li>
 <li>
-[Getting Started](https://github.com/BIAPT/EEGapp/wiki/Getting-Started)
+<a href="https://github.com/BIAPT/EEGapp/wiki/Getting-Started">Getting Started</a>
 </li>
 <li>
-<b>How to use</b>
+<a href="https://github.com/BIAPT/EEGapp/wiki/How-to-use">How to Use</a>
 </li>
 <li>
 <b>Examples</b>
