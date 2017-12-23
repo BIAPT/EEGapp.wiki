@@ -1,9 +1,9 @@
 <ul>
 <li>
-<b>Home</b>
+[Home](https://github.com/BIAPT/EEGapp/wiki/Home)
 </li>
 <li>
-<b>Getting Started</b>
+[Getting Started](https://github.com/BIAPT/EEGapp/wiki/Getting-Started)
 </li>
 <li>
 <b>How to use</b>
