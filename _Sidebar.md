@@ -11,15 +11,15 @@
 <li>
 <b>Examples</b>
 <ul>
-<li><b>Spectrogram and Topographic Map</b></li>
-<li><b>Phase-Amplitude Coupling</b></li>
-<li><b>Coherence</b></li>
-<li><b>Phase Lag Index</b></li>
-<li><b>Directed Phase Lag Index</b></li>
-<li><b>Symbolic Transfer Entropy</b></li>
-<li><b>Graph Theory</b></li>
-<li><b>Other features</b></li>
-<li><b>Command Line Functions</b></li>
+<li><a href="https://github.com/BIAPT/EEGapp/wiki/Spectrogram-and-Topographic-Map">Spectrogram and Topographic Map</a></li>
+<li><a href="https://github.com/BIAPT/EEGapp/wiki/Phase-Amplitude-Coupling">Phase-Amplitude Coupling</a></li>
+<li><a href="https://github.com/BIAPT/EEGapp/wiki/Coherence">Coherence</a></li>
+<li><a href="https://github.com/BIAPT/EEGapp/wiki/Phase-Lag-Index">Phase Lag Index</a></li>
+<li><a href="https://github.com/BIAPT/EEGapp/wiki/Directed-Phase-Lag-Index">Directed Phase Lag Index</a></li>
+<li><a href="https://github.com/BIAPT/EEGapp/wiki/Symbolic-Transfer-Entropy">Symbolic Transfer Entropy</a></li>
+<li><a href="https://github.com/BIAPT/EEGapp/wiki/Graph-Theory">Graph Theory</a></li>
+<li><a href="https://github.com/BIAPT/EEGapp/wiki/Other-features">Other features</a></li>
+<li><a href="https://github.com/BIAPT/EEGapp/wiki/Command-Line-Functions">Command Line Functions</a></li>
 </ul>
 </li>
 
