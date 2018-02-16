@@ -1,1 +1,1 @@
-<p>&copy 2018,BIAPT Lab</p>
+<p>&copy; 2018, <a href="http://www.moraeslab.com/biapt/">BIAPT LAB</a> </p>
