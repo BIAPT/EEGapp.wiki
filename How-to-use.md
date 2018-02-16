@@ -20,5 +20,5 @@ data in eeglab. Each EEG techniques will have its own folder inside the main fol
 an analysis session. You will need to click on the “Load EEG Data” button and load the
 EEG structure file that was previously saved from egglab. You can select more than one EEG data set by holding ctrl while selecting you EEG structure files.</li>
 <li><b>Selecting Analysis techniques: </b>Select and click on the radio-button next to the name of the analysis techniques you wish to perform on the loaded dataset. A window will open for each analysis technique that will prompt you to enter some variables related to the given analysis.</li>
-<li><b>Running the pipeline: </b></li>
+<li><b>Running the pipeline: </b>When all the analysis techniques desired have been selected then you only need to click "Launch Analysis" and wait for the pipeline to be done calculating!</li>
 </ol>
