@@ -21,7 +21,7 @@ where you will be able to enter the order in which you want each channel to appe
 </li>
 </ol>
 <h2>Bandpass Menu : </h2>
-<p> In the bandpass menu you can select at which frequency you want to filter your EEG data in order to do the Phase Lag Index analysis. If you select more than one frequency pass, the analysis will be repeated for each bandpass,</p>
+<p> In the bandpass menu you can select at which frequency you want to filter your EEG data in order to do the directed phase Lag Index analysis. If you select more than one frequency pass, the analysis will be repeated for each bandpass,</p>
 <ul>
 <li>
 Full: Full band goes from 1Hz to 50Hz. 
